@@ -39,3 +39,4 @@ if __name__ == "__main__":
     main()
 
 # 2026 in one line: the plot was messy, but the character development was real.
+# The planner never organized the year, but it did hold it up in the end.
